@@ -1,0 +1,13 @@
+# ==========================================
+# FINANCEAI - PRODUCTION DEPENDENCIES
+#Purpose: Contains the essential packages required to run the FINANCEAI backend in production
+# ==========================================
+
+# FastAPI: Framework for building backend APIs
+fastapi==0.168.4
+
+# Uvicorn: ASGI server that runs our FastAPI application
+uvicorn[standard]==0.58.0
+
+# Pydantic: Validates API input and output data
+pydantic==2.14.4
