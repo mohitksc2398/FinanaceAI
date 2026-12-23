@@ -1,0 +1,14 @@
+# ==========================================
+# FINANCEAI - DEVELOPMENT & TEST DEPENDENCIES
+# Purpose: Contains additional packages needed during development and testing. 
+#It also installs production dependencies through the -r reference.
+# ==========================================
+
+# Include all production dependencies
+-r requirements.txt
+
+# Pytest: Runs automated tests
+pytest==9.2.0
+
+# HTTPX: Allows tests to make HTTP requests to our API
+httpx==0.29.0
